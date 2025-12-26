@@ -1,0 +1,8 @@
+{
+  "vendor": "VendorA",
+  "fields": {
+    "serviceDate": null,
+    "invoiceNumber": "INV-002",
+    "amount": 200.0
+  }
+}
